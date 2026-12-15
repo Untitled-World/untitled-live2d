@@ -20,5 +20,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-live2d/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-live2d/",
-  "status": "planned"
+  "status": "ready"
 }
