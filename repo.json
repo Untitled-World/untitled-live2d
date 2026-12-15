@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-live2d",
+  "kind": "live2d",
+  "mode": "index-only",
+  "childManaged": true,
+  "splitRule": {
+    "type": "sub-area"
+  },
+  "children": [
+    "untitled-live2d-model-01-04",
+    "untitled-live2d-model-05-08",
+    "untitled-live2d-model-09-12",
+    "untitled-live2d-model-13-16",
+    "untitled-live2d-model-17-20",
+    "untitled-live2d-model-21-26",
+    "untitled-live2d-model-sub",
+    "untitled-live2d-motion"
+  ],
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-live2d/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-live2d/",
+  "status": "planned"
+}
